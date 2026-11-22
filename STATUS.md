@@ -5,20 +5,51 @@ Alleinige aktuelle Statusquelle dieses registrierten Projekts. Historische Abnah
 | Feld | Wert |
 |---|---|
 | Projekt | reverse-aging |
-| Arbeitsstatus | aktiv; seit E-035 Vorprod (heger.earth/vorprod/reverse-aging/) und Prod (heger.earth/reverse-aging/), Fettstoffwechsel-Seite Fassung 1.0. |
-| Letzte Statusaktualisierung | 2026-11-18T20:04:00+01:00 |
-| Zuletzt erledigt | 18.11.2026: E-035 umgesetzt – Workflow main → Vorprod, prod → live, veroeffentlichen.sh mit --freigeben. E-036: Repo und Seite bleiben öffentlich. Danach Freigabeprüfung angepasst: Bei reinen Doku-/Statuscommits gilt der zuletzt ausgelieferte, inhaltlich gleiche Commit (fee705f), auf Vorprod und Prod veröffentlicht. |
-| Nächster Schritt | Kein offener Schritt – alles Beauftragte ist erledigt. |
+| Arbeitsstatus | aktiv; COS-022: getrennter Build-/Artefakt-/Publisher-Workflow lokal vorbereitet, nicht veröffentlicht. |
+| Letzte Statusaktualisierung | 2026-11-22T20:15:47+01:00 |
+| Zuletzt erledigt | COS-022: gemeinsame CI-UID/GID-Korrektur unabhängig geprüft, unveränderter Wrapper; 25 künstliche Shellfälle und 122 Artefaktfälle bestanden, hier keine Veröffentlichung. |
+| Nächster Schritt | Geprüften lokalen Kandidaten über den bestehenden Weg auf Vorprod ausliefern und rücklesen. |
 | Offene Entscheidung | keine |
 | Inhaltsstand | geprüft: Unterseite Fettstoffwechsel am 17.11.2026 von Ernesto als Fassung 1.0 freigegeben; die Dosierungen auf Pfad A bleiben ausdrücklich redaktionelle Vorschläge und sind in der Fußnote so gekennzeichnet. |
-| Prüfstand | geprüft: Deployment-Tests (32/32) und Seitenbau in den Actions bestanden; Prod-Deploy 44303770351 am 18.11.2026 success, Live-Version fee705f bestätigt. |
-| Site-Stand | veröffentlicht: http://heger.earth/reverse-aging/ aus Commit fee705f (Branch prod), Action 44303770351 erfolgreich am 18.11.2026; Vorprod http://heger.earth/vorprod/reverse-aging/. |
+| Prüfstand | offen: lokale Builds und unabhängiger enger CI-Recheck bestanden, tatsächlicher eigener CI-/Vorprod-Nachweis steht aus. |
+| Site-Stand | veröffentlicht: letzter dokumentierter Prod-Nachweis fee705f, COS-022-Kandidat bisher ausschließlich lokal. |
 | Site-Projekt-ID | GitHub ernesto-earth/reverse-aging |
 | Site-Version | fee705f / 2026-11-18T12:25:36.174Z |
 | Site-URL | http://heger.earth/reverse-aging/ (Link auch als .webloc im Ordner) |
-| Zuletzt aktualisiert durch | Claude im Auftrag Ernestos vom 2026-11-18; nur diese Statusquelle geändert, keine Veröffentlichung daraus abgeleitet. |
+| Zuletzt aktualisiert durch | Hermes, COS-022; lokale Vorbereitung ohne Veröffentlichung oder Betriebsumstellung. |
 
 ## Belege
+
+### COS-022 – gemeinsame CI-Rechtekorrektur geprüft, 22.11.2026
+
+- Runner-UID/GID und schreibbares HOME für den credentialfreien Container ergänzt;
+  alle bestehenden Isolationsgates erhalten. `deleg_a0b22914` ohne Blocker,
+  Workflow-Pin `3b6e1894f6259e57176547a4371310e6c13c2a76a506f1cf97edb9253e6adcc7`.
+  25/25 künstliche Shellfälle, 122 Artefaktfälle/49 Shellblöcke bestanden; keine
+  eigene Linux-/Hostingabnahme. Nur Rezepte wurde separat tatsächlich ausgeliefert.
+- Vorherige Statuszeit `2026-11-22T15:21:34+01:00`; Zuletzt erledigt: COS-022: Workflow lokal getrennt und mit Artefakt-Fixtures geprüft; zwei isolierte Builds desselben eingefrorenen Quellstands liefern identische Dateihashes.
+- Vorheriger nächster Schritt: COS-022-Zweitprüfung und tatsächlichen CI-/Vorprod-Nachweis abschließen.
+- Vorheriger Prüfstand: offen: lokale Workflow-Fixtures und isolierte Wiederholungsbuilds bestanden, unabhängige COS-022-Schlussprüfung und tatsächlicher CI-Lauf stehen aus.
+
+### COS-022 – lokale Workflowvorbereitung, 22.11.2026
+
+- Nur `.github/workflows/deploy.yml` und diese Statuspflege geändert; aktiver
+  `veroeffentlichen.sh` bleibt bytegleich zu HEAD. Text, Hub, Assets und historische
+  fachliche Freigaben unverändert; nichts veröffentlicht.
+- Fünf-Workflow-Harness im COS: 118 Artefakt-/Grenzfälle und 49 Shellblöcke bestanden;
+  Routinen-Verifiersuite 32/32. Kein tatsächlicher Docker-/Hostinglauf daraus ableiten.
+- Zwei tatsächliche Sandbox-Builds derselben privaten Git-Snapshotkopie
+  `4ac9ab9852d9486c6158b51f97c72792e965388b`: je 25 öffentliche Dateien für beide
+  Zielpräfixe, vollständige Pfad-/Hashinventare identisch; Kopie nicht gepusht.
+  Git-Quellparent `336ce323e50dcfca94f36127a45bb6940644615d`.
+- COS-022-Schlussprüfung, Gesamtpaket und tatsächliche CI-Auslieferung noch offen;
+  kein Commit/Push und keine Betriebsaktivierung.
+- Vorheriger Arbeitsstatus: aktiv; seit E-035 Vorprod (heger.earth/vorprod/reverse-aging/) und Prod (heger.earth/reverse-aging/), Fettstoffwechsel-Seite Fassung 1.0.
+- Vorherige Statusaktualisierung: 2026-11-18T20:04:00+01:00; durch Claude im Auftrag Ernestos vom 2026-11-18; nur diese Statusquelle geändert, keine Veröffentlichung daraus abgeleitet.
+- Vorheriges „Zuletzt erledigt“: 18.11.2026: E-035 umgesetzt – Workflow main → Vorprod, prod → live, veroeffentlichen.sh mit --freigeben. E-036: Repo und Seite bleiben öffentlich. Danach Freigabeprüfung angepasst: Bei reinen Doku-/Statuscommits gilt der zuletzt ausgelieferte, inhaltlich gleiche Commit (fee705f), auf Vorprod und Prod veröffentlicht.
+- Vorheriger nächster Schritt: Kein offener Schritt – alles Beauftragte ist erledigt.
+- Vorheriger Prüfstand: geprüft: Deployment-Tests (32/32) und Seitenbau in den Actions bestanden; Prod-Deploy 44303770351 am 18.11.2026 success, Live-Version fee705f bestätigt.
+- Vorheriger Site-Stand: veröffentlicht: http://heger.earth/reverse-aging/ aus Commit fee705f (Branch prod), Action 44303770351 erfolgreich am 18.11.2026; Vorprod http://heger.earth/vorprod/reverse-aging/.
 
 ### Offene Entscheidung geschlossen, 17.11.2026
 
