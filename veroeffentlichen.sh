@@ -3,6 +3,7 @@
 #   ./veroeffentlichen.sh "Kurze Beschreibung der Änderung"   bauen, committen, auf main pushen → Vorprod prüfen
 #   ./veroeffentlichen.sh --pruefen                           nur Deploy-Lauf des letzten Commits auf Vorprod prüfen
 #   ./veroeffentlichen.sh --abgleichen                        nur neuere Commits vom Repo übernehmen
+#   (E-045: reiner Inhalt – keine Code-Datei im Commit – geht dabei automatisch direkt live → Prod prüfen)
 #   ./veroeffentlichen.sh --freigeben <commit>                geprüften main-Commit nach prod vorspulen → Prod prüfen
 #
 # E-035: main ist Vorprod (heger.earth/vorprod/<seite>/), prod ist live. Freigeben nur auf ausdrückliche
@@ -65,6 +66,10 @@ if [ -n "${COS_GIT_TOKEN:-}" ] && [ -z "${GIT_ASKPASS:-}" ]; then
   git_opts=(-c credential.helper=)
 fi
 g() { git ${git_opts[@]+"${git_opts[@]}"} "$@"; }
+# E-045: reine Inhaltsänderungen gehen direkt live – gemeinsamer Prüfer im Chief of Staff
+INHALT_LIVE_SH="/Users/ernesto/Documents/a.5. Projekte/Chief of Staff/scripts/inhalt-live.sh"
+[ -r "$INHALT_LIVE_SH" ] || stop "Gemeinsamer Inhaltsprüfer fehlt: $INHALT_LIVE_SH"
+. "$INHALT_LIVE_SH"
 
 # E-035: Freigabe – genau den geprüften main-Commit nach prod vorspulen, nie erzwingen.
 if [ "$STUFE" = "prod" ]; then
@@ -155,6 +160,7 @@ if [ "$nur_pruefen" = 0 ]; then
   fi
   rm -f push.err
   say "== Push erfolgreich."
+  inhalt_live   # E-045: reiner Inhalt → sofort auf prod, Prüfung unten dann gegen Prod
 else
   sha=${FREIGABE_SHA:-$(git rev-parse HEAD)}
   say "== Prüfe Commit ${sha:0:7} ($(git log -1 --format=%s "$sha"))"
@@ -203,4 +209,4 @@ say "== Live-Abgleich: $check"
 deployed_at=$(printf '%s' "$check" | "$NODE" -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).deployed_at))') || stop "Prüfergebnis nicht lesbar."
 live_commit=$(printf '%s' "$check" | "$NODE" -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).commit))') || stop "Prüfergebnis nicht lesbar."
 
-say "ERGEBNIS: veröffentlicht – Commit ${sha:0:7}, deployed_at $deployed_at, $deploy, $SITE_URL HTTP $ERWARTET_HTTP am geprüften Ziel, Live-Commit ${live_commit:0:7}$( [ "$live_commit" = "$sha" ] && echo " stimmt überein" || echo " inhaltlich gleich (seither nur Dateien außerhalb der Seite geändert)")"
+say "ERGEBNIS: $( [ "$INHALT_LIVE" = 1 ] && echo "LIVE (reiner Inhalt, E-045) – " )veröffentlicht – Commit ${sha:0:7}, deployed_at $deployed_at, $deploy, $SITE_URL HTTP $ERWARTET_HTTP am geprüften Ziel, Live-Commit ${live_commit:0:7}$( [ "$live_commit" = "$sha" ] && echo " stimmt überein" || echo " inhaltlich gleich (seither nur Dateien außerhalb der Seite geändert)")"
