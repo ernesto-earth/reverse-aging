@@ -171,7 +171,12 @@ fi
 SEITEN_PFADE=(site/ .github/workflows/deploy.yml deploy-pruefen.mjs test-deploy-pruefen.mjs)
 deploy_sha=$(git log -1 --format=%H "$sha" -- "${SEITEN_PFADE[@]}")
 [ -n "$deploy_sha" ] || stop "Kein seitenrelevanter Commit für den Live-Abgleich gefunden."
-erlaubt=$( { echo "$sha"; git rev-list --ancestry-path "$deploy_sha..$sha"; echo "$deploy_sha"; } | awk 'NF && !s[$0]++' | paste -sd, -)
+# Commits mit genau demselben Seitenstand wie $sha (bis 100 zurück, neueste zuerst) – z. B. wenn eine Änderung
+# zurückgenommen wurde und deshalb nie live ging: dann ist der früher ausgelieferte, gleiche Stand richtig.
+seiten_stand() { git ls-tree -r "$1" -- "${SEITEN_PFADE[@]}" | git hash-object --stdin; }
+gleicher_stand() { local ziel c; ziel=$(seiten_stand "$sha")
+  for c in $(git rev-list --first-parent -n 100 "$sha"); do [ "$(seiten_stand "$c")" = "$ziel" ] && echo "$c"; done; }
+erlaubt=$( { echo "$sha"; git rev-list --ancestry-path "$deploy_sha..$sha"; echo "$deploy_sha"; gleicher_stand; } | awk 'NF && !s[$0]++' | paste -sd, -)
 [ "$deploy_sha" = "$sha" ] || say "== Seit ${deploy_sha:0:7} keine Änderung an der Seite; live darf ${deploy_sha:0:7} oder ein späterer Commit bis ${sha:0:7} sein."
 
 # Den Deploy-Workflow für genau diesen Commit abwarten (öffentlich auch ohne Token).
