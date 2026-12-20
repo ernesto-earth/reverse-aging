@@ -5,16 +5,16 @@ Alleinige aktuelle Statusquelle dieses registrierten Projekts. Historische Abnah
 | Feld | Wert |
 |---|---|
 | Projekt | reverse-aging |
-| Arbeitsstatus | aktiv; Abschnitt Lipome auf der Fettstoffwechsel-Seite liegt auf Vorprod und wartet auf Freigabe nach Prod. |
-| Letzte Statusaktualisierung | 2026-12-20T15:52:10+01:00 |
-| Zuletzt erledigt | 20.12.2026: Fettstoffwechsel-Seite um einen allgemeinen Abschnitt Lipome (Text, Karte, 14 Nachweise) ergänzt und auf Vorprod veröffentlicht. |
-| Nächster Schritt | Ernesto sieht den Abschnitt Lipome auf Vorprod durch und entscheidet über die Freigabe nach Prod. |
-| Offene Entscheidung | Freigabe des Abschnitts Lipome (Commit 8ec0ba1) nach Prod. |
-| Inhaltsstand | offen: Abschnitt Lipome noch nicht von Ernesto durchgesehen; übrige Fettstoffwechsel-Seite am 17.11.2026 als Fassung 1.0 freigegeben. |
-| Prüfstand | geprüft: Deployment-Tests (32/32) und Seitenbau bestanden, Vorprod-Deploy 50639871329 am 20.12.2026 success, Commit 8ec0ba1 auf Vorprod bestätigt. |
-| Site-Stand | veröffentlicht: Prod http://heger.earth/reverse-aging/ unverändert aus fee705f; Vorprod http://heger.earth/vorprod/reverse-aging/ aus 8ec0ba1. |
+| Arbeitsstatus | aktiv; Fettstoffwechsel-Seite mit Abschnitt Lipome ist live (Prod und Vorprod auf gleichem Stand). |
+| Letzte Statusaktualisierung | 2026-12-20T15:55:53+01:00 |
+| Zuletzt erledigt | 20.12.2026: Fettstoffwechsel-Seite um einen allgemeinen Abschnitt Lipome (Text, Karte, 14 Nachweise) ergänzt und nach Freigabe durch Ernesto live gestellt. |
+| Nächster Schritt | Kein offener Schritt – alles Beauftragte ist erledigt. |
+| Offene Entscheidung | keine |
+| Inhaltsstand | geprüft: Abschnitt Lipome am 20.12.2026 von Ernesto für Prod freigegeben; übrige Fettstoffwechsel-Seite seit 17.11.2026 Fassung 1.0. |
+| Prüfstand | geprüft: Deployment-Tests (32/32) und Seitenbau bestanden; Prod-Deploy 50640270370 am 20.12.2026 success, Live-Version 8ec0ba1 bestätigt. |
+| Site-Stand | veröffentlicht: http://heger.earth/reverse-aging/ aus Commit 8ec0ba1 (Branch prod) am 20.12.2026; Vorprod http://heger.earth/vorprod/reverse-aging/ gleicher Stand. |
 | Site-Projekt-ID | GitHub ernesto-earth/reverse-aging |
-| Site-Version | fee705f / 2026-11-18T12:25:36.174Z |
+| Site-Version | 8ec0ba1 / 2026-12-20T14:54:55.953Z |
 | Site-URL | http://heger.earth/reverse-aging/ (Link auch als .webloc im Ordner) |
 | Zuletzt aktualisiert durch | Claude im Auftrag Ernestos vom 2026-12-20. |
 
