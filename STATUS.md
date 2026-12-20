@@ -5,18 +5,18 @@ Alleinige aktuelle Statusquelle dieses registrierten Projekts. Historische Abnah
 | Feld | Wert |
 |---|---|
 | Projekt | reverse-aging |
-| Arbeitsstatus | aktiv; seit E-035 Vorprod (heger.earth/vorprod/reverse-aging/) und Prod (heger.earth/reverse-aging/), Fettstoffwechsel-Seite Fassung 1.0. |
-| Letzte Statusaktualisierung | 2026-11-18T20:04:00+01:00 |
-| Zuletzt erledigt | 18.11.2026: E-035 umgesetzt – Workflow main → Vorprod, prod → live, veroeffentlichen.sh mit --freigeben. E-036: Repo und Seite bleiben öffentlich. Danach Freigabeprüfung angepasst: Bei reinen Doku-/Statuscommits gilt der zuletzt ausgelieferte, inhaltlich gleiche Commit (fee705f), auf Vorprod und Prod veröffentlicht. |
-| Nächster Schritt | Kein offener Schritt – alles Beauftragte ist erledigt. |
-| Offene Entscheidung | keine |
-| Inhaltsstand | geprüft: Unterseite Fettstoffwechsel am 17.11.2026 von Ernesto als Fassung 1.0 freigegeben; die Dosierungen auf Pfad A bleiben ausdrücklich redaktionelle Vorschläge und sind in der Fußnote so gekennzeichnet. |
-| Prüfstand | geprüft: Deployment-Tests (32/32) und Seitenbau in den Actions bestanden; Prod-Deploy 44303770351 am 18.11.2026 success, Live-Version fee705f bestätigt. |
-| Site-Stand | veröffentlicht: http://heger.earth/reverse-aging/ aus Commit fee705f (Branch prod), Action 44303770351 erfolgreich am 18.11.2026; Vorprod http://heger.earth/vorprod/reverse-aging/. |
+| Arbeitsstatus | aktiv; Abschnitt Lipome auf der Fettstoffwechsel-Seite liegt auf Vorprod und wartet auf Freigabe nach Prod. |
+| Letzte Statusaktualisierung | 2026-12-20T15:52:10+01:00 |
+| Zuletzt erledigt | 20.12.2026: Fettstoffwechsel-Seite um einen allgemeinen Abschnitt Lipome (Text, Karte, 14 Nachweise) ergänzt und auf Vorprod veröffentlicht. |
+| Nächster Schritt | Ernesto sieht den Abschnitt Lipome auf Vorprod durch und entscheidet über die Freigabe nach Prod. |
+| Offene Entscheidung | Freigabe des Abschnitts Lipome (Commit 8ec0ba1) nach Prod. |
+| Inhaltsstand | offen: Abschnitt Lipome noch nicht von Ernesto durchgesehen; übrige Fettstoffwechsel-Seite am 17.11.2026 als Fassung 1.0 freigegeben. |
+| Prüfstand | geprüft: Deployment-Tests (32/32) und Seitenbau bestanden, Vorprod-Deploy 50639871329 am 20.12.2026 success, Commit 8ec0ba1 auf Vorprod bestätigt. |
+| Site-Stand | veröffentlicht: Prod http://heger.earth/reverse-aging/ unverändert aus fee705f; Vorprod http://heger.earth/vorprod/reverse-aging/ aus 8ec0ba1. |
 | Site-Projekt-ID | GitHub ernesto-earth/reverse-aging |
 | Site-Version | fee705f / 2026-11-18T12:25:36.174Z |
 | Site-URL | http://heger.earth/reverse-aging/ (Link auch als .webloc im Ordner) |
-| Zuletzt aktualisiert durch | Claude im Auftrag Ernestos vom 2026-11-18; nur diese Statusquelle geändert, keine Veröffentlichung daraus abgeleitet. |
+| Zuletzt aktualisiert durch | Claude im Auftrag Ernestos vom 2026-12-20. |
 
 ## Belege
 
