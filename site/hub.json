@@ -1,7 +1,7 @@
 {
   "title": "Reverse Aging – Routinen für ein starkes Älterwerden",
-  "stand": "16. November 2026",
-  "standShort": "Stand 16. Nov. 2026",
+  "stand": "20. Dezember 2026",
+  "standShort": "Stand 20. Dez. 2026",
   "pages": [
     {
       "id": "ueberblick",
@@ -760,6 +760,18 @@
           "lit"
         ],
         "detail": "Alkohol"
+      },
+      {
+        "title": "Lipome",
+        "big": "9 von 10",
+        "sub": "wuchsen nach Spritzen, die nur den Fettabbau anregen, wieder",
+        "rows": [
+          ["Alltag", "schrumpft sie nicht verlässlich"],
+          ["Ohne OP", "nur kleine Studien"],
+          ["Wächst ein Knoten", "ärztlich abklären"]
+        ],
+        "tag": ["kleine Humanstudien", "lit"],
+        "detail": "Lipome"
       }
     ]
   },

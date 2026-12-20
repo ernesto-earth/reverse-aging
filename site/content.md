@@ -398,6 +398,42 @@ Die Hebel lassen sich in zwei Gruppen ordnen: weniger Fett in die Fettzellen gel
 - **Yohimbin, Synephrin, Clenbuterol, hoch dosiertes Koffein als Pulver:** Herzrasen, Blutdruckkrisen, Rhythmusstörungen.
 - **Hoch dosiertes Niacin:** hemmt den Fettabbau.
 
+### Lipome
+
+**[Fachliteratur]** Lipome sind gutartige Knoten aus Fettzellen. Gewohnheiten, die den Fettstoffwechsel stützen, lassen sie nach heutigem Wissen nicht verlässlich schrumpfen. Kein Verfahren ohne Operation entfernt sie nachweislich auf Dauer.
+
+#### Warum ein Lipom nicht einfach mit abnimmt
+
+- **Gebremster Fettabbau:** Im Vergleich mit normalem Unterhautfett derselben Personen war in Lipomen die Aktivität vieler Gene so verändert, dass weniger vom Botenstoff cAMP zu erwarten ist. Er löst den Fettabbau aus.[^fs-lipom-lipolyse]
+- **Mehr Zellen:** Dieselbe Arbeit fand Hinweise auf eine verstärkte Neubildung von Fettzellen.[^fs-lipom-lipolyse] Selbst wenn die Zellen Fett abgeben, bleiben sie da und können sich wieder füllen.
+- **Anlage:** Bei der familiären multiplen Lipomatose treten viele Lipome in einer Familie auf; der Erbgang gilt als dominant, aber unterschiedlich ausgeprägt.[^fs-lipom-familie]
+
+#### Was mit dem Stoffwechsel zusammenhängt
+
+- **Blutfette, Blutdruck, Zucker:** Bei 7.868 Erwachsenen mit Lipomen waren Fettstoffwechselstörungen, Bluthochdruck, Adipositas und Typ-2-Diabetes häufiger als in der Vergleichsbevölkerung.[^fs-lipom-stoffwechsel] Das ist ein Zusammenhang, kein Beweis für eine Ursache. Es ist aber ein guter Anlass, diese Werte prüfen zu lassen.
+- **Alkohol:** Die seltene Madelung-Krankheit mit flächigen, nicht abgekapselten Fettmassen geht oft mit hohem Alkoholkonsum einher.[^fs-lipom-madelung] Ob Verzicht ihr Fortschreiten bremst, ist offen; eine Übersicht von 2024 verneint es.[^fs-lipom-madelung2] Auf gewöhnliche Lipome lässt sich das nicht übertragen.
+- **Medikamente:** In Einzelfällen entstanden viele Lipome unter Glitazonen, einer Gruppe von Diabetesmitteln. In einem Fall begannen sie binnen vier Wochen nach dem Absetzen zu schrumpfen.[^fs-lipom-glitazon] Nichts eigenmächtig absetzen.
+- **Vitamin D:** In einer Serie mit neun Personen wurden sechs Lipome kleiner, drei wuchsen nicht weiter. Eine Kontrollgruppe fehlte.[^fs-lipom-vitd] Eine Empfehlung für hohe Dosen folgt daraus nicht.
+
+#### Behandlung ohne Operation: was die Studien zeigen
+
+| Verfahren | Ergebnis | Grenzen |
+|---|---|---|
+| Kollagenase als Spritze | Nach sechs Monaten bei 17 von 19 Lipomen mindestens halbierte Fläche, unter Placebo bei keinem[^fs-lipom-kollagenase] | Eine kleine Studie; für Lipome nicht zugelassen |
+| Desoxycholsäure als Spritze | Mindestens 75 % weniger Fläche bei 7 bis 14 % der Behandelten, unter Placebo bei 12 %[^fs-lipom-doc] | Bei diesem Ziel kein klarer Vorteil gegenüber Placebo; 62 Personen |
+| Desoxycholat mit Phosphatidylcholin („Fett-weg-Spritze“) | Im Mittel 56 % weniger Volumen[^fs-lipom-meso] | Kein Placebovergleich, nur zwölf Wochen Nachbeobachtung |
+| Fokussierter Ultraschall | Im Mittel 58 % weniger Volumen[^fs-lipom-hifu] | Neun Personen, keine Kontrollgruppe |
+| Kortison als Spritze | Tastbare Größe im Mittel von 5 auf 2 cm[^fs-lipom-kortison] | Acht Personen; bei dreien kehrten die Beschwerden binnen zwei Jahren zurück |
+| Spritzen, die den Fettabbau anregen | Nach vier Wochen halbes Volumen[^fs-lipom-camp] | Danach wuchsen neun von zehn Lipomen wieder |
+
+Die Ergebnisse sind nicht direkt vergleichbar, weil teils Volumen, teils Fläche, teils Länge gemessen wurde. Ein halbiertes Volumen fällt weniger auf, als es klingt: Bei einer Kugel schrumpft der Durchmesser dabei nur um rund ein Fünftel.
+
+#### Wann ärztlich abklären
+
+- **Wachsende Knoten:** Die britische Leitlinie empfiehlt bei einem ungeklärten, größer werdenden Knoten eine rasche Ultraschalluntersuchung.[^fs-lipom-nice]
+- **[Redaktioneller Vorschlag]** Ebenso abklären lassen: Knoten ab etwa 5 cm, tiefe, harte, kaum verschiebliche oder schmerzhafte Knoten und solche, die nach einer Entfernung wiederkehren.
+- **[Redaktioneller Vorschlag]** Vor jeder Behandlung muss die Diagnose feststehen. Nicht selbst spritzen, aufschneiden oder quetschen. Bei vielen Lipomen oder betroffenen Verwandten nach einer fachärztlichen oder genetischen Abklärung fragen.
+
 ### Wirkung prüfen
 
 **[Redaktioneller Vorschlag]**
@@ -665,7 +701,7 @@ Relevante weitere Bücher des Autors sind unter anderem *HIT-Fitness* und ein ei
 
 ---
 
-*Stand: 16. November 2026 (Abschnitt Fettstoffwechsel ergänzt; übrige Inhalte Stand 3. November 2026). Zusammengeführt aus dem Routinen-Hub und dem quellenkritischen Reverse-Aging-Wiki (Recherchestand 12. Oktober 2026). Keine medizinische Diagnose oder individuelle Therapie- oder Trainingsanweisung.*
+*Stand: 20. Dezember 2026 (Abschnitt Lipome ergänzt; übriger Abschnitt Fettstoffwechsel Stand 16. November 2026, übrige Inhalte Stand 3. November 2026). Zusammengeführt aus dem Routinen-Hub und dem quellenkritischen Reverse-Aging-Wiki (Recherchestand 12. Oktober 2026). Keine medizinische Diagnose oder individuelle Therapie- oder Trainingsanweisung.*
 
 [^toc]: Morawa, öffentliche Buchvorschau, Inhaltsverzeichnis; zusätzlich durch die Themenliste der Styria-Presseinformation plausibilisiert. Zugriff 12.10.2026.
 [^verlag]: Kneipp/Styria, Verlagsseite zu *Reverse Aging*. Zugriff 12.10.2026.
@@ -731,3 +767,17 @@ Relevante weitere Bücher des Autors sind unter anderem *HIT-Fitness* und ein ei
 [^fs-kurkuma]: [Kurkuma und Leberschäden, US-Register](https://pubmed.ncbi.nlm.nih.gov/36252717/). Zugriff 16.11.2026.
 [^fs-rotreis]: [Rotschimmelreis: EU-Regelung und Verbotsentwurf](https://www.freyrsolutions.com/consumer-industry-news/eu-draft-regulation-proposes-complete-ban-on-monacolins-from-red-yeast-rice-in-foods-and-supplements) (Sekundärquelle). Zugriff 16.11.2026.
 [^fs-acetat]: Jocken et al. (2018): [Acetat und Lipolyse in menschlichen Fettzellen](https://frontiersin.org/articles/10.3389/fendo.2017.00372/pdf). Zugriff 16.11.2026.
+[^fs-lipom-lipolyse]: Le Duc et al. (2021): [Verminderte Lipolyse im Lipom](https://pubmed.ncbi.nlm.nih.gov/33235355/), *International Journal of Obesity*. Zugriff 20.12.2026.
+[^fs-lipom-familie]: Lemaitre et al. (2021): [Multiple symmetrische und familiäre Lipomatose](https://pubmed.ncbi.nlm.nih.gov/34687914/) (Übersichtsarbeit, Zusammenfassung). Zugriff 20.12.2026.
+[^fs-lipom-stoffwechsel]: Berger et al. (2025): [Lipome und Komponenten des metabolischen Syndroms](https://pubmed.ncbi.nlm.nih.gov/41409612/), Querschnittsstudie. Zugriff 20.12.2026.
+[^fs-lipom-madelung]: Enzi et al. (2002): [Langzeitstudie mit 31 Betroffenen](https://pubmed.ncbi.nlm.nih.gov/11850759/) (Zusammenfassung). Zugriff 20.12.2026.
+[^fs-lipom-madelung2]: Hu et al. (2024): [Entstehung der multiplen symmetrischen Lipomatose](https://pmc.ncbi.nlm.nih.gov/articles/PMC11487982/), *Adipocyte* (Übersichtsarbeit). Zugriff 20.12.2026.
+[^fs-lipom-glitazon]: Femia und Klein (2010): [Lipome unter Pioglitazon](https://pubmed.ncbi.nlm.nih.gov/20409422/) (Einzelfall mit Verweis auf einen früheren Fall). Zugriff 20.12.2026.
+[^fs-lipom-vitd]: Martin et al. (2024): [Vitamin D und Rückbildung von Lipomen](https://pubmed.ncbi.nlm.nih.gov/39723312/) (Fallserie). Zugriff 20.12.2026.
+[^fs-lipom-kollagenase]: ClinicalTrials.gov: [Kollagenase bei Lipomen, NCT02249052](https://clinicaltrials.gov/study/NCT02249052), Registerergebnisse; jede Person erhielt Wirkstoff und Placebo in je ein Lipom. Zugriff 20.12.2026.
+[^fs-lipom-doc]: ClinicalTrials.gov: [Desoxycholsäure bei oberflächlichen Lipomen, NCT00608842](https://clinicaltrials.gov/study/NCT00608842), Registerergebnisse nach 20 Wochen, drei Wirkstoffstärken. Zugriff 20.12.2026.
+[^fs-lipom-meso]: Kataria et al. (2021): [Mesotherapie im Vergleich zur Operation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7909353/), randomisierte Studie mit 126 Personen, davon 66 mit Spritzen. Zugriff 20.12.2026.
+[^fs-lipom-hifu]: Shemer et al. (2013): [Fokussierter Ultraschall bei Lipomen](https://pubmed.ncbi.nlm.nih.gov/23866057/). Zugriff 20.12.2026.
+[^fs-lipom-kortison]: Hayward et al. (2018): [Triamcinolon bei schmerzhaften Lipomen](https://pubmed.ncbi.nlm.nih.gov/29785238/). Zugriff 20.12.2026.
+[^fs-lipom-camp]: Redman et al. (2011): [Isoproterenol und Prednisolon bei Lipomen](https://pubmed.ncbi.nlm.nih.gov/21272189/). Zugriff 20.12.2026.
+[^fs-lipom-nice]: NICE: [Leitlinie NG12, Abschnitt Weichteilsarkom](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer). Zugriff 20.12.2026.
